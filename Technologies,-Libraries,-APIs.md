@@ -1,2 +1,4 @@
 - Javascript
 - Canvas
+- HTML
+- CSS
