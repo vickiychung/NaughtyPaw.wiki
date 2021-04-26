@@ -10,4 +10,6 @@ If the player aims for the stall owner's head, the owner will get mad.
 
 ## Backup B
 
-There will be a pile of random stuff on the table, and the cat will steal each of them and stash them under the sofa while the human is working. The human will turn around from time to time. If the cat gets caught, the player loses. If the cat successfully stashes everything, the player wins.
+There will be a pile of random stuff on the table, and the cat will steal each of them and stash them under the sofa while the human is working. 
+The human will turn around from time to time. 
+If the cat gets caught, the player loses. If the cat successfully stashes everything, the player wins.
