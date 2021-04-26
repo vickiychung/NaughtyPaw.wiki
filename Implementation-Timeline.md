@@ -1,17 +1,18 @@
 ### Day 1 
 _April 26th, 2021_
-- Display a bubble tea order to the player, refreshes when one is done
-- Display a self-spinning roulette with ingredients that the player can click (or press a key)to stop
+- Cat movement logic
+- Human movement logic
+- Items stashing logic
 
 ### Day 2
 _April 27th, 2021_
-- Catch up on Day1's work
-- Improve visuals
+- Winning logic
+- Catch up on 1st day's work
 
 ### Day 3
 _April 28th, 2021_
-- Track the player's score
-- Countdown timer of 60s
+- Add visuals
+- Integrate logic with visuals
 
 ### Day 4
 _April 29th, 2021_
