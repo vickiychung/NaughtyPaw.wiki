@@ -1,1 +1,1 @@
-Welcome to the BubbleTea wiki!
+Welcome to the NaughtyPaw wiki!
