@@ -1,7 +1,5 @@
-Player will receive bubble tea orders, and their job is to select the correct ingredients for each order.
+There are some items scattered on the table, and the cat will steal each of them and stash them under the sofa while the human is working. 
 
-Ingredients come in different categories (tea, topping, milk, sugar, ice) and will be shown on a self-spinning roulette. Player has to grab the ingredient by stopping the roulette at the right position.
+The human will turn around from time to time. 
 
-Player's earnings (points) is increased for each successful order, and subtracted for each failed order.
-
-Each game lasts for 1 min. Final earnings (points) will be shown.
+If the cat gets caught, the player loses. If the cat successfully stashes everything, the player wins.
