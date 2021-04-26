@@ -1,4 +1,11 @@
-1. Display a bubble tea order to the player, refreshes when one is done
-2. Display a self-spinning roulette with ingredients that the player can click (or press a key)to stop
-3. Track the player's score
-4. Countdown timer of 60s
+1. Cat and human movements
+    - Cat moving between table and sofa. 
+    - Human looking at cat at random times.
+2. Stashing items
+    - Item being picked up by cat one at a time.
+    - Item being stashed under the sofa one at a time.
+3. Winning logic
+    - Player loses if the human turns while the cat is moving.
+    - Player wins if all items have been stashed away.
+4. Draw out setting with Canvas
+    - human, cat, laptop, table, items, sofa
