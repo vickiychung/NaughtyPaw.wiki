@@ -1,4 +1,4 @@
-There are some items scattered on the table, and the cat will steal each of them and stash them under the sofa while the human is working. 
+There are some items scattered around, and the cat will steal each of them and stash them under the sofa while the human is working. 
 
 The human will turn around from time to time. 
 
